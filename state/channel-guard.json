@@ -1,6 +1,6 @@
 {
   "schema": "saos-owner-channel/channel-guard@1",
-  "at": "2026-11-21T07:06:12.224Z",
+  "at": "2026-11-21T19:15:37.340Z",
   "envelopeLedger": "VALID (bun run validate — fail-closed upstream step)",
   "claimsTotal": 18,
   "leasesActive": 0,
